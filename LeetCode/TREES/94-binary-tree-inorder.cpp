@@ -34,8 +34,10 @@ the traversal function and return the vector
 
 COMPLEXITY:
 TIME:O(n)
-SPACE:O(n)
 
+SPACE:
+AUXILLARY SPACE:O(h) h - height of the tree
+outside space:O(n)
 RUNTIME:100%
 
 
