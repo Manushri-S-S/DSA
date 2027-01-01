@@ -26,7 +26,7 @@ jobs:
         run: python scripts/sync_platforms.py
         env:
           LEETCODE_USERNAME: Manushri-S-S
-          CODEFORCES_HANDLE: manu21208shri
+          CODEFORCES_HANDLE: LILYLOOPS
       - name: Regenerate dashboard
         run: python scripts/update_progress.py
       - name: Commit dashboard updates
